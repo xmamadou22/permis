@@ -1,1 +1,1 @@
-{"status": "available", "slots": {"17-12-26": ["09:03", "09:20", "09:33"]}}
+{"status": "none", "slots": {}}
